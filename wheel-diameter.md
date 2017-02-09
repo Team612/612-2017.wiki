@@ -1,0 +1,1 @@
+the diameter of the wheel is 3.9 in.
